@@ -2,7 +2,7 @@ Welcome to the predict_future_sales wiki!
 
 
 1. add below lines in ~/.bashrc
-{code}
+
 kpython(){
   docker run -v $PWD:/tmp/working -w=/tmp/working --rm -it kaggle/python python "$@"
 }
@@ -18,7 +18,7 @@ kjupyter() {
 kbash() {
   docker exec -it kaggle-docker /bin/bash
 }
-{code}
+
 2. apply .bashrc or relogin
 . ~/.bashrc
 
