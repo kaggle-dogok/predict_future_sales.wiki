@@ -20,6 +20,7 @@ kbash() {
 }
 
 2. apply .bashrc or relogin
+
 . ~/.bashrc
 
 3. run docker images 
