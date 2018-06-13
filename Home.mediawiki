@@ -4,7 +4,7 @@ Welcome to the predict_future_sales wiki!
 
 1. add below lines in ~/.bashrc
 
-JUPYTER_PORT=50500
+JUPYTER_PORT=50504
 DOCKER_NAME=kaggle-docker_$USER
 
 kpython(){
