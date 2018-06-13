@@ -23,7 +23,7 @@ kbash() {
 . ~/.bashrc
 
 3. run docker images 
-# > kdocker
+# kdocker
 
 4. execute jupyter notebook
-# > kjupyter
+# kjupyter
