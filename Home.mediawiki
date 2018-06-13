@@ -1,6 +1,7 @@
 Welcome to the predict_future_sales wiki!
 
 
+
 1. add below lines in ~/.bashrc
 
 kpython(){
